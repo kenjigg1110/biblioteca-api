@@ -1,0 +1,11 @@
+# Entorno virtual y caché de Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Bases de datos SQLite
+*.db
+
+# Imágenes subidas (se conserva solo la carpeta)
+uploads/*
+!uploads/.gitkeep
